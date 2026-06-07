@@ -1,0 +1,457 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{BEF7B679-F2FA-4BF5-88CF-02D8EC992B18}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>gd_chính</RootNamespace>
+    <AssemblyName>gd chính</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Bunifu.Licensing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=f89b4760ba7dcb6b, processorArchitecture=MSIL">
+      <HintPath>..\packages\Bunifu.Licensing.6.3.0\lib\net472\Bunifu.Licensing.dll</HintPath>
+    </Reference>
+    <Reference Include="Bunifu.UI.WinForms, Version=0.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Bunifu.UI.WinForms.9.1.0\lib\net472\Bunifu.UI.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>..\packages\Guna.UI2.WinForms.2.0.4.7\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="Krypton.Toolkit, Version=100.25.11.328, Culture=neutral, PublicKeyToken=a87e673e9ecb6e8e, processorArchitecture=MSIL">
+      <HintPath>..\packages\Krypton.Toolkit.100.25.11.328\lib\net472\Krypton.Toolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="RJCodeAdvance.RJControls, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\RJCodeAdvance.RJControls.1.0.0\lib\net45\RJCodeAdvance.RJControls.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.CodeDom, Version=9.0.0.4, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.CodeDom.9.0.4\lib\net462\System.CodeDom.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.DirectoryServices" />
+    <Reference Include="System.IO, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IO.4.3.0\lib\net462\System.IO.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Net.Http, Version=4.1.1.3, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Net.Http.4.3.4\lib\net46\System.Net.Http.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.4.3.0\lib\net462\System.Runtime.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.Cryptography.Algorithms, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Algorithms.4.3.0\lib\net463\System.Security.Cryptography.Algorithms.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Encoding.4.3.0\lib\net46\System.Security.Cryptography.Encoding.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.Primitives.4.3.0\lib\net46\System.Security.Cryptography.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Security.Cryptography.X509Certificates.4.3.0\lib\net461\System.Security.Cryptography.X509Certificates.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CartItemControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CartItemControl.Designer.cs">
+      <DependentUpon>CartItemControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CartItemDonHang.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CartItemDonHang.Designer.cs">
+      <DependentUpon>CartItemDonHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ChatItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ChatItem.Designer.cs">
+      <DependentUpon>ChatItem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Data\CartRepository.cs" />
+    <Compile Include="Data\Db.cs" />
+    <Compile Include="Data\OrderRepository1.cs" />
+    <Compile Include="Data\ProductRepository.cs" />
+    <Compile Include="EmailService.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FrmProductDetail.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdChinhSach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdChinhSach.Designer.cs">
+      <DependentUpon>gdChinhSach.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdDangKy1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdDangKy1.Designer.cs">
+      <DependentUpon>gdDangKy1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdDangKy2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdDangKy2.Designer.cs">
+      <DependentUpon>gdDangKy2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdDangNhap.Designer.cs">
+      <DependentUpon>gdDangNhap.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdDiaChi.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdDiaChi.Designer.cs">
+      <DependentUpon>gdDiaChi.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdDonHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdDonHang.Designer.cs">
+      <DependentUpon>gdDonHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdGioiHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdGioiHang.Designer.cs">
+      <DependentUpon>gdGioiHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdHotDeals.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdHotDeals.Designer.cs">
+      <DependentUpon>gdHotDeals.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdHoTro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdHoTro.Designer.cs">
+      <DependentUpon>gdHoTro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdMuaHang.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdMuaHang.Designer.cs">
+      <DependentUpon>gdMuaHang.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdQuenMatKhau1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdQuenMatKhau1.Designer.cs">
+      <DependentUpon>gdQuenMatKhau1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdQuenMatKhau2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdQuenMatKhau2.Designer.cs">
+      <DependentUpon>gdQuenMatKhau2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdTaiKhoan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdTaiKhoan.Designer.cs">
+      <DependentUpon>gdTaiKhoan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdThongBao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdThongBao.Designer.cs">
+      <DependentUpon>gdThongBao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdUuDai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdUuDai.Designer.cs">
+      <DependentUpon>gdUuDai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdXacNhanMa.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdXacNhanMa.Designer.cs">
+      <DependentUpon>gdXacNhanMa.cs</DependentUpon>
+    </Compile>
+    <Compile Include="gdXacThucMaMK.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="gdXacThucMaMK.Designer.cs">
+      <DependentUpon>gdXacThucMaMK.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ItemThongBao.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ItemThongBao.Designer.cs">
+      <DependentUpon>ItemThongBao.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\CartItemVm.cs" />
+    <Compile Include="Models\OrderItemVm.cs" />
+    <Compile Include="Models\Product.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SearchItem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="SearchItem.Designer.cs">
+      <DependentUpon>SearchItem.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="CartItemControl.resx">
+      <DependentUpon>CartItemControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CartItemDonHang.resx">
+      <DependentUpon>CartItemDonHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ChatItem.resx">
+      <DependentUpon>ChatItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FrmProductDetail.resx">
+      <DependentUpon>FrmProductDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdChinhSach.resx">
+      <DependentUpon>gdChinhSach.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdDangKy1.resx">
+      <DependentUpon>gdDangKy1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdDangKy2.resx">
+      <DependentUpon>gdDangKy2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdDangNhap.resx">
+      <DependentUpon>gdDangNhap.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdDiaChi.resx">
+      <DependentUpon>gdDiaChi.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdDonHang.resx">
+      <DependentUpon>gdDonHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdGioiHang.resx">
+      <DependentUpon>gdGioiHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdHotDeals.resx">
+      <DependentUpon>gdHotDeals.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdHoTro.resx">
+      <DependentUpon>gdHoTro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdMuaHang.resx">
+      <DependentUpon>gdMuaHang.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdQuenMatKhau1.resx">
+      <DependentUpon>gdQuenMatKhau1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdQuenMatKhau2.resx">
+      <DependentUpon>gdQuenMatKhau2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdTaiKhoan.resx">
+      <DependentUpon>gdTaiKhoan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdThongBao.resx">
+      <DependentUpon>gdThongBao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdUuDai.resx">
+      <DependentUpon>gdUuDai.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdXacNhanMa.resx">
+      <DependentUpon>gdXacNhanMa.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="gdXacThucMaMK.resx">
+      <DependentUpon>gdXacThucMaMK.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ItemThongBao.resx">
+      <DependentUpon>ItemThongBao.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="SearchItem.resx">
+      <DependentUpon>SearchItem.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include=".editorconfig" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxWMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <Content Include="Images\sp1.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp10.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp10.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp11.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp11.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp12.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp12.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp2.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp2.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp3.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp3.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp4.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp4.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp5.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp5.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp6.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp6.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp7.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp7.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp8.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp8.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp9.1.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Images\sp9.jpg">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
